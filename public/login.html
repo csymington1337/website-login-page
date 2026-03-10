@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website User Login</title>
+
+    <link rel="stylesheet" href="main.css">
+    <script src="login.js" defer></script>
+</head>
+<body>
+
+    <div class = "main-container">
+        <h2>User Login</h2>
+
+        <div class = "form-container">
+            <p>
+                Please enter your username and password to continue.<br>
+                Click <a href="register.html">here</a> to register.
+            </p>
+
+            <form id="login-form" novalidate>
+
+                <label for="userName">Username:</label>
+                <input type="text" id="username" name="username" size="50" autocomplete="enabled" pattern="^[A-Za-z][A-Za-z0-9_ ]{2,15}$" required>
+                <span id="usernameError" class="error"></span>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" size="50" autocomplete="enabled" pattern="^[A-Za-z][A-Za-z0-9_ ]{2,15}$" required>
+                <span id="passwordError" class="error"></span>
+
+                <div class="buttons">
+                    <button class="button" id= "submitBtn" type="submit" disabled>Submit</button>
+                    <button class="button" id="reset" type="reset">Reset</button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+
+
+</body>
+</html>

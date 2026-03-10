@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website User Registration</title>
+
+    <link rel="stylesheet" href="main.css">
+    <script src="register.js" defer></script>
+</head>
+<body>
+
+    <div class = "main-container">
+        <h2>User Registration</h2>
+
+        <div class = "form-container">
+            <p>
+                Already have an account?<br>Click <a href="login.html">here</a> to log in.
+            </p>
+
+            <form id="login-form" novalidate>
+                
+                <label for="firstName">First Name:</label>
+                <input type="text" id="firstName" name="firstName" autocomplete="enabled" pattern="^[A-Za-z][A-Za-z]{2,15}$" required>
+                <span id="firstNameError" class="error"></span>
+                
+                <label for="lastName">Last Name:</label>
+                <input type="text" id="lastName" name="lastName" autocomplete="enabled" pattern="^[A-Za-z][A-Za-z]{2,15}$" required>
+                <span id="lastNameError" class="error"></span>
+                        
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" size="50" autocomplete="enabled" pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$" required>
+                <span id="emailError" class="error"></span>       
+                 
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" autocomplete="enabled" pattern="^[A-Za-z][A-Za-z0-9_ ]{2,15}$" required>
+                <span id="usernameError" class="error"></span>
+            
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password"  autocomplete="enabled" pattern="^[A-Za-z][A-Za-z0-9_ ]{2,15}$" required>
+                <span id="passwordError" class="error"></span>    
+
+                <label for="confirm-password">Confirm Password:</label>
+                <input type="password" id="confirm-password" name="confirm-password"  autocomplete="enabled" pattern="^[A-Za-z][A-Za-z0-9_ ]{2,15}$" required>
+                <span id="confirmPassError" class="error"></span>
+
+                <div class="buttons">
+                    <button class="button" id= "submit" type="submit" disabled>Submit</button>
+                    <button class="button" id="reset" type="reset">Reset</button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+
+
+</body>
+</html>
